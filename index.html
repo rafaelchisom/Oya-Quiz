@@ -193,6 +193,8 @@ input{font:inherit}
 .qstage{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center}
 @media (max-width:760px){.qstage{grid-template-columns:minmax(0,1fr)}.qstage .ring{justify-self:center}}
 .qtext{font-family:var(--display);font-weight:400;font-size:clamp(28px,4.4vw,52px);line-height:1.08;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+.animal{width:min(100%,32vh,320px);height:auto;overflow:hidden;border:6px solid white;border-radius:12px;background:white}
+.rmedia .animal{width:min(42vw,24vh,220px)}
 .media{display:flex;justify-content:center}
 .emoji{font-size:clamp(64px,11vw,128px);line-height:1.1;letter-spacing:.06em;text-align:center}
 .flag{max-height:190px;max-width:100%;border-radius:10px;box-shadow:0 10px 30px var(--shadow);background:#fff}
@@ -319,6 +321,8 @@ const CONFIG = {
    a = index of the correct option. e = emoji clue. f = flag code (flagcdn.com). */
 const CATS = [
   { id:"naija",  name:"Naija Vibes",      blurb:"How well do you know the motherland?", c:"#2ED573", fg:"#052B14" },
+  { id:"animalsM", name:"Guess the Animal · Medium", blurb:"Identify the animal in the picture", c:"#80E7BC", fg:"#052B14" },
+  { id:"animalsH", name:"Guess the Animal · Hard", blurb:"Rare animals and tricky lookalikes", c:"#FFC078", fg:"#321C08" },
   { id:"flags",  name:"Guess the Flag",   blurb:"One flag, four countries",             c:"#FF4757", fg:"#FFFFFF" },
   { id:"world",  name:"Around the World", blurb:"Capitals, maps and wild facts",        c:"#1E90FF", fg:"#FFFFFF" },
   { id:"emoji",  name:"Emoji Movies",     blurb:"Name the film from emojis",            c:"#FFB302", fg:"#2A1D00" },
@@ -330,7 +334,33 @@ const CATS = [
 ];
 const catOf = id => allCats().find(c => c.id === id) || CATS[0];
 
+// Each row matches one illustration. Shuffle the choices when creating the game.
+const animals = [
+  ["Red panda","Raccoon","Red fox","Coati"],
+  ["Ring-tailed lemur","Marmoset","Meerkat","Capuchin"],
+  ["Meerkat","Prairie dog","Otter","Ferret"],
+  ["Capybara","Wombat","Beaver","Groundhog"],
+  ["Armadillo","Pangolin","Hedgehog","Echidna"],
+  ["Toucan","Hornbill","Macaw","Kingfisher"],
+  ["Puffin","Penguin","Pelican","Guillemot"],
+  ["Walrus","Elephant seal","Sea lion","Manatee"],
+  ["Giant anteater","Aardvark","Tapir","Honey badger"],
+  ["Spotted hyena","African wild dog","Jackal","Coyote"],
+  ["Okapi","Bongo","Mountain zebra","Nyala"],
+  ["Pangolin","Armadillo","Echidna","Aardvark"],
+  ["Shoebill","Marabou stork","Hamerkop","Saddle-billed stork"],
+  ["Saiga antelope","Dik-dik","Pronghorn","Goitered gazelle"],
+  ["Axolotl","Olm","Mudpuppy","Hellbender"],
+  ["Maned wolf","Dhole","Ethiopian wolf","Crab-eating fox"],
+  ["Cassowary","Emu","Greater rhea","Ostrich"],
+  ["Proboscis monkey","Hamadryas baboon","Golden snub-nosed monkey","Mandrill"],
+  ["Malayan tapir","Baird’s tapir","Mountain tapir","Brazilian tapir"],
+  ["Fennec fox","Bat-eared fox","Kit fox","Corsac fox"]
+];
 const BANK = [
+  ...animals.map((o, animal) => ({
+    c: animal < 10 ? "animalsM" : "animalsH", animal, q:"Which animal is this?", o, a:0
+  })),
   // Naija Vibes
   {c:"naija", q:"What is the capital of Nigeria?", o:["Abuja","Lagos","Kano","Port Harcourt"], a:0},
   {c:"naija", q:"How many states does Nigeria have?", o:["30","32","36","37"], a:2},
@@ -663,7 +693,9 @@ async function generateCategory(){
   finally{ gen.busy = false; render(); }
 }
 let qClock = { idx: -1, start: 0 };
-let revealing = -1;
+let pendingPhase = null;
+let advanceAt = 0, timedPhase = null;
+const phaseKey = g => [g.id, g.status, g.q_index].join("|");
 let lastView = "";
 let myResults = store.get("oya.results", {}); // per game: { [q_index]: {correct, points, streak} }
 let pendingChoice = null;
@@ -707,7 +739,7 @@ async function createGame(){
   const picked = mixed.slice(0, setup.count).map(q => {
     const order = shuffle([0,1,2,3]);
     const ai = customCats.find(k => k.id === q.c);
-    return { c:q.c, cn: ai ? ai.name : null, q:q.q, o:order.map(i => q.o[i]), a:order.indexOf(q.a), e:q.e || null, f:q.f || null };
+    return { c:q.c, animal:q.animal, cn: ai ? ai.name : null, q:q.q, o:order.map(i => q.o[i]), a:order.indexOf(q.a), e:q.e || null, f:q.f || null };
   });
   const token = uuid();
   $("createBtn").disabled = true;
@@ -716,20 +748,46 @@ async function createGame(){
     if (r.status !== "ok") throw new Error(r.status);
     hostSess = { gameId: r.id, token, code: r.code };
     if (LIVE) store.set("oya.host", hostSess);
-    role = "host"; revealing = -1; qClock = { idx:-1, start:0 };
+    role = "host"; pendingPhase = null; qClock = { idx:-1, start:0 };
     watch(r.id);
   }catch(e){ toast("Couldn't create the game. Check your connection and try again."); $("createBtn").disabled = false; }
 }
 async function hostSet(status, idx){
+  const phase = phaseKey(S.game);
+  if (pendingPhase === phase) return;
+  pendingPhase = phase;
   try{
     const r = await api.hostSet(hostSess.gameId, hostSess.token, status, idx);
-    if (r.status !== "ok") toast("Only the host screen can control this game.");
+    if (r.status !== "ok"){
+      if (pendingPhase === phase) pendingPhase = null;
+      toast("Only the host screen can control this game.");
+    }
     sub && sub.refresh();
-  }catch(e){ toast("Connection hiccup. Tap again."); }
+  }catch(e){
+    if (pendingPhase === phase) pendingPhase = null;
+    advanceAt = Date.now() + 2000;
+    toast("Connection hiccup. Tap again.");
+  }
+}
+function advanceSeconds(){
+  return Math.max(0, Math.ceil((advanceAt - Date.now()) / 1000));
 }
 function hostTick(){
-  if (role !== "host" || !S || S.game.status !== "question") return;
-  const g = S.game, left = Math.max(0, g.q_seconds - (Date.now() - qClock.start)/1000);
+  if (role !== "host" || !S?.game) return;
+  const g = S.game;
+  if (g.status === "reveal" || g.status === "leaderboard"){
+    const remaining = advanceSeconds();
+    const label = $("advanceIn");
+    if (label) label.textContent = confirm ? "Paused" : remaining + "s";
+    if (confirm) advanceAt = Date.now() + remaining * 1000;
+    if (remaining || confirm || pendingPhase === phaseKey(g)) return;
+    if (g.q_index === g.questions.length - 1) hostSet("finished", g.q_index);
+    else if (g.status === "reveal") hostSet("leaderboard", g.q_index);
+    else hostSet("question", g.q_index + 1);
+    return;
+  }
+  if (g.status !== "question") return;
+  const left = Math.max(0, g.q_seconds - (Date.now() - qClock.start)/1000);
   const ring = document.querySelector(".ring");
   if (ring){
     ring.querySelector(".num").textContent = Math.ceil(left);
@@ -737,8 +795,8 @@ function hostTick(){
     ring.classList.toggle("low", left <= 5);
   }
   const answered = S.answers.filter(a => a.q_index === g.q_index).length;
-  if ((left <= 0 || (S.players.length && answered >= S.players.length)) && revealing !== g.q_index){
-    revealing = g.q_index; ding(); hostSet("reveal", g.q_index);
+  if ((left <= 0 || (S.players.length && answered >= S.players.length)) && pendingPhase !== phaseKey(g)){
+    ding(); hostSet("reveal", g.q_index);
   }
 }
 setInterval(hostTick, 250);
@@ -865,7 +923,7 @@ function openHowTo(){
       <li><span class="num" style="background:var(--a)" aria-hidden="true">1</span><div><span class="who">The host</span><h3>Set up a game</h3><p>On a laptop or TV, open <b>oyaquiz.com</b>, tap <b>Set up a game</b>, pick your categories, then <b>Create game</b>. The host doesn’t need a PIN.</p></div></li>
       <li><span class="num" style="background:var(--b)" aria-hidden="true">2</span><div><span class="who">The host</span><h3>Share the PIN</h3><p>A 6-digit PIN and a QR code appear on the big screen. Read the PIN out, or let people scan the QR code.</p></div></li>
       <li><span class="num" style="background:var(--c);color:var(--c-fg)" aria-hidden="true">3</span><div><span class="who">Everyone else</span><h3>Join on your phone</h3><p>Scan the QR code, or open oyaquiz.com and type the PIN. Add your name, pick a mood, and tap <b>Let’s go</b>. Your name pops up on the big screen.</p></div></li>
-      <li><span class="num" style="background:var(--d)" aria-hidden="true">4</span><div><span class="who">Everyone</span><h3>Oya nau!</h3><p>When everyone’s in, the host taps <b>Oya nau!</b> Questions show on the big screen; tap your answer on your phone. Right and fast scores the most, and answer streaks earn bonus points.</p></div></li>
+      <li><span class="num" style="background:var(--d)" aria-hidden="true">4</span><div><span class="who">Everyone</span><h3>Oya nau!</h3><p>When everyone’s in, the host taps <b>Oya nau!</b> Questions show on the big screen; tap your answer on your phone. Right and fast scores the most, and answer streaks earn bonus points. The answer, leaderboard and next question appear automatically.</p></div></li>
     </ol>
     <div class="tips">
       <div class="tip"><b>Not in the same room?</b><p>When setting up, choose <b>Remote</b>. Everyone sees the questions on their own phone, so you just share the link in the group chat.</p></div>
@@ -958,6 +1016,19 @@ function answerTiles(q, mode, counts){
     </div>`; }).join("")}</div>`;
 }
 function media(q){
+  const n = q.animal;
+  if (Number.isInteger(n) && n >= 0 && n < animals.length){
+    // The illustrated columns vary in width across rows.
+    const row = Math.floor(n/5), col = n%5;
+    const edges = [
+      [0,286,560,790,1112,1402],
+      [0,290,492,801,1116,1402],
+      [0,270,565,790,1102,1402],
+      [0,275,520,796,1106,1402]
+    ][row];
+    const x = edges[col], width = edges[col+1] - x;
+    return `<div class="media"><svg class="animal" role="img" aria-label="Mystery animal" viewBox="${x} ${row*280} ${width} 280"><image href="animals.png" width="1402" height="1122"/></svg></div>`;
+  }
   if (q.e) return `<div class="media"><div class="emoji" aria-label="Emoji clue">${q.e}</div></div>`;
   if (q.f) return `<div class="media"><img class="flag" src="https://flagcdn.com/w640/${q.f}.png" alt="A country flag" onerror="this.outerHTML='<div class=&quot;flag-fallback&quot;>${flagEmoji(q.f)}</div>'"></div>`;
   return "";
@@ -974,7 +1045,12 @@ function renderHost(app){
   const g = S.game, total = g.questions.length;
   const q = g.q_index >= 0 ? g.questions[g.q_index] : null;
   const cat = q ? catOf(q.c) : null;
-  const view = `${g.status}|${g.q_index}|${confirm || ""}`;
+  const phase = phaseKey(g);
+  if (phase !== timedPhase){
+    timedPhase = phase;
+    advanceAt = Date.now() + (g.status === "reveal" ? 4000 : 5000);
+  }
+  const view = phase + "|" + (confirm || "");
   const firstPaint = view !== lastView; lastView = view;
 
   if (g.status === "lobby"){
@@ -1040,7 +1116,7 @@ function renderHost(app){
         </div>${endBar()}
         <div style="display:flex;flex-direction:column;gap:14px">${media(q)}<h2 class="qtext">${esc(q.q)}</h2></div>
         ${answerTiles(q, "reveal", counts)}
-        <div class="actions"><button class="btn go big" data-act="${last ? "finish" : "board"}">${last ? "Final results" : "Leaderboard"}</button></div>
+        <div class="actions"><button class="btn go big" data-act="${last ? "finish" : "board"}">${last ? "Final results" : "Leaderboard"} · <span id="advanceIn">${advanceSeconds()}s</span></button></div>
       </div>`;
     return;
   }
@@ -1053,7 +1129,7 @@ function renderHost(app){
         <p class="muted" style="text-align:center;margin:0 0 6px">After question ${g.q_index+1} of ${total}</p>
         ${top.map((p,i) => `<div class="lrow"><span class="rk">${i+1}</span><span class="nm">${face(p)} ${esc(p.name)}${p.streak >= 2 ? ` <span class="streak">${p.streak} in a row</span>` : ""}</span><span class="plus ${p.last_points ? "" : "zero"}">+${p.last_points}</span><span class="sc">${p.score.toLocaleString()}</span></div>`).join("")}
         ${endBar()}
-        <div class="actions" style="margin-top:8px">${endBtn()}<button class="btn go big" data-act="next">Next question</button></div>
+        <div class="actions" style="margin-top:8px">${endBtn()}<button class="btn go big" data-act="next">Next question · <span id="advanceIn">${advanceSeconds()}s</span></button></div>
       </div>`;
     return;
   }
@@ -1206,11 +1282,11 @@ document.addEventListener("click", e => {
     case "askEnd": confirm = "end"; render(); break;
     case "noConfirm": confirm = null; render(); break;
     case "leaveNow": leaveGame(); break;
-    case "endNow": confirm = null; revealing = g.q_index; hostSet("finished", g.q_index); break;
+    case "endNow": confirm = null; hostSet("finished", g.q_index); break;
     case "all": allCats().forEach(c => setup.cats.add(c.id)); render(); break;
     case "none": setup.cats.clear(); render(); break;
     case "start": hostSet("question", 0); break;
-    case "skip": revealing = g.q_index; hostSet("reveal", g.q_index); break;
+    case "skip": hostSet("reveal", g.q_index); break;
     case "board": hostSet("leaderboard", g.q_index); break;
     case "next": hostSet("question", g.q_index + 1); break;
     case "finish": hostSet("finished", g.q_index); break;
