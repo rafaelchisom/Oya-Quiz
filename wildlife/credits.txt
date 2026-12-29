@@ -1,0 +1,185 @@
+Wildlife photos from iNaturalist, unmodified medium-size files.
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+CC BY: https://creativecommons.org/licenses/by/4.0/
+Each entry lists the file, species, source observation, photo ID and credit.
+
+20.jpg | Leopard | Panthera pardus | https://www.inaturalist.org/observations/108292969 | 182303394 | tcager | CC0
+21.jpg | Cheetah | Acinonyx jubatus | https://www.inaturalist.org/observations/36979517 | 58544633 | (c) Karim Haddad, some rights reserved (CC BY) | cc-by
+22.jpg | Jaguar | Panthera onca | https://www.inaturalist.org/observations/165286274 | 286099462 | paulomascaretti | CC0
+23.jpg | Tiger | Panthera tigris | https://www.inaturalist.org/observations/130812220 | 222405547 | (c) Morten Ross, some rights reserved (CC BY) | cc-by
+24.jpg | Lion | Panthera leo | https://www.inaturalist.org/observations/95286309 | 158168063 | baldcoot | CC0
+25.jpg | Cougar | Puma concolor | https://www.inaturalist.org/observations/36764643 | 58167568 | bradenjudson | CC0
+26.jpg | Bobcat | Lynx rufus | https://www.inaturalist.org/observations/16676607 | 25151300 | hannawacker | CC0
+27.jpg | Serval | Leptailurus serval | https://www.inaturalist.org/observations/226814289 | 402298864 | gambolingquail | CC0
+28.jpg | Caracal | Caracal caracal | https://www.inaturalist.org/observations/67701843 | 109451869 | (c) Christiaan Viljoen, some rights reserved (CC BY) | cc-by
+29.jpg | Red fox | Vulpes vulpes | https://www.inaturalist.org/observations/327531235 | 593398391 | terrybb | CC0
+30.jpg | Coyote | Canis latrans | https://www.inaturalist.org/observations/38619550 | 61403705 | (c) Kevin Lynch, some rights reserved (CC BY) | cc-by
+31.jpg | Grey wolf | Canis lupus | https://www.inaturalist.org/observations/89575669 | 147935857 | kimruttanselbee | CC0
+32.jpg | African wild dog | Lycaon pictus | https://www.inaturalist.org/observations/294640556 | 530342946 | (c) Darío De la Fuente, some rights reserved (CC BY) | cc-by
+33.jpg | Arctic fox | Vulpes lagopus | https://www.inaturalist.org/observations/4785 | 9202 | (c) Drew Avery, some rights reserved (CC BY) | cc-by
+34.jpg | Raccoon | Procyon lotor | https://www.inaturalist.org/observations/24833475 | 38408348 | kent_ozment | CC0
+35.jpg | Striped skunk | Mephitis mephitis | https://www.inaturalist.org/observations/31994029 | 50133857 | no rights reserved | cc0
+36.jpg | European badger | Meles meles | https://www.inaturalist.org/observations/5723 | 11100 | (c) mark.wilkinson1, some rights reserved (CC BY) | cc-by
+37.jpg | Sea otter | Enhydra lutris | https://www.inaturalist.org/observations/308999730 | 557544676 | (c) Mickey Wu, some rights reserved (CC BY) | cc-by
+38.jpg | Polar bear | Ursus maritimus | https://www.inaturalist.org/observations/179552115 | 312611076 | stevestevens | CC0
+39.jpg | Brown bear | Ursus arctos | https://www.inaturalist.org/observations/7383584 | 9581603 | (c) Annika Lindqvist, some rights reserved (CC BY) | cc-by
+40.jpg | Koala | Phascolarctos cinereus | https://www.inaturalist.org/observations/190585782 | 334142508 | myrmecophil | CC0
+41.jpg | Wombat | Vombatus ursinus | https://www.inaturalist.org/observations/381755705 | 698547159 | (c) Barry Stewart, some rights reserved (CC BY) | cc-by
+42.jpg | Kangaroo | Macropus giganteus | https://www.inaturalist.org/observations/191060791 | 335081422 | (c) Mark Kriedemann, some rights reserved (CC BY) | cc-by
+43.jpg | Echidna | Tachyglossus aculeatus | https://www.inaturalist.org/observations/10697020 | 14939394 | neotrigonia | CC0
+44.jpg | Tasmanian devil | Sarcophilus harrisii | https://www.inaturalist.org/observations/363039009 | 662658737 | (c) Ramit Singal, some rights reserved (CC BY) | cc-by
+45.jpg | Beaver | Castor canadensis | https://www.inaturalist.org/observations/337321454 | 613178891 | (c) Agustin Aga, some rights reserved (CC BY) | cc-by
+46.jpg | Porcupine | Erethizon dorsatum | https://www.inaturalist.org/observations/149362326 | 257360711 | (c) Dawn Nelson, some rights reserved (CC BY) | cc-by
+47.jpg | Hedgehog | Erinaceus europaeus | https://www.inaturalist.org/observations/121297251 | 205239510 | (c) Justin Cormack, some rights reserved (CC BY) | cc-by
+48.jpg | Chipmunk | Tamias striatus | https://www.inaturalist.org/observations/408159007 | 750213445 | no rights reserved | cc0
+49.jpg | Marmot | Marmota flaviventris | https://www.inaturalist.org/observations/4211232 | 5022814 | (c) Thomas Koffel, some rights reserved (CC BY) | cc-by
+50.jpg | Moose | Alces alces | https://www.inaturalist.org/observations/234113061 | 416144711 | jeffcherry | CC0
+51.jpg | Reindeer | Rangifer tarandus | https://www.inaturalist.org/observations/96124667 | 159652596 | (c) Paul Asman and Jill Lenoble, some rights reserved (CC BY) | cc-by
+52.jpg | Wildebeest | Connochaetes taurinus | https://www.inaturalist.org/observations/87163145 | 143660497 | phiro | CC0
+53.jpg | Warthog | Phacochoerus africanus | https://www.inaturalist.org/observations/216711983 | 383297218 | szhang | CC0
+54.jpg | Gazelle | Eudorcas thomsonii | https://www.inaturalist.org/observations/188460600 | 329854690 | cuihenggang | CC0
+55.jpg | Impala | Aepyceros melampus | https://www.inaturalist.org/observations/103095559 | 172474069 | (c) Tom Kennedy, some rights reserved (CC BY) | cc-by
+56.jpg | Mountain goat | Oreamnos americanus | https://www.inaturalist.org/observations/206638240 | 365419593 | (c) Paul McClellan, some rights reserved (CC BY) | cc-by
+57.jpg | Bighorn sheep | Ovis canadensis | https://www.inaturalist.org/observations/82350254 | 135147514 | gabriela_zaldumbide | CC0
+58.jpg | Dromedary | Camelus dromedarius | https://www.inaturalist.org/observations/65803331 | 105974064 | terolinjama | CC0
+59.jpg | White rhino | Ceratotherium simum | https://www.inaturalist.org/observations/78493987 | 128463888 | (c) anasacuta, some rights reserved (CC BY) | cc-by
+60.jpg | Hippopotamus | Hippopotamus amphibius | https://www.inaturalist.org/observations/144595033 | 248202241 | (c) Alan Manson, some rights reserved (CC BY) | cc-by
+61.jpg | Plains zebra | Equus quagga | https://www.inaturalist.org/observations/58970711 | 94184711 | no rights reserved | cc0
+62.jpg | African elephant | Loxodonta africana | https://www.inaturalist.org/observations/58665742 | 93674728 | (c) dhfischer, some rights reserved (CC BY) | cc-by
+63.jpg | Gorilla | Gorilla beringei | https://www.inaturalist.org/observations/385532277 | 705812051 | aparrot1 | CC0
+64.jpg | Chimpanzee | Pan troglodytes | https://www.inaturalist.org/observations/713027 | 895774 | (c) Carrie Seltzer, some rights reserved (CC BY) | cc-by
+65.jpg | Orangutan | Pongo pygmaeus | https://www.inaturalist.org/observations/39490830 | 62662319 | (c) Pirataber, some rights reserved (CC BY) | cc-by
+66.jpg | Baboon | Papio anubis | https://www.inaturalist.org/observations/9364033 | 12713186 | simontonge | CC0
+67.jpg | Sloth | Bradypus variegatus | https://www.inaturalist.org/observations/366975067 | 670139199 | (c) Joao Quental, some rights reserved (CC BY) | cc-by
+68.jpg | Howler monkey | Alouatta palliata | https://www.inaturalist.org/observations/189133674 | 331232208 | aparrot1 | CC0
+69.jpg | Sea lion | Zalophus californianus | https://www.inaturalist.org/observations/226586926 | 401870087 | (c) David Rankin, some rights reserved (CC BY) | cc-by
+70.jpg | Manatee | Trichechus manatus | https://www.inaturalist.org/observations/110798971 | 186967568 | (c) Robin White, some rights reserved (CC BY) | cc-by
+71.jpg | Orca | Orcinus orca | https://www.inaturalist.org/observations/163442610 | 282690764 | no rights reserved | cc0
+72.jpg | Bottlenose dolphin | Tursiops truncatus | https://www.inaturalist.org/observations/155425521 | 268666852 | stevestevens | CC0
+73.jpg | Whale shark | Rhincodon typus | https://www.inaturalist.org/observations/134590116 | 229381770 | (c) Daniel Benák, some rights reserved (CC BY) | cc-by
+74.jpg | Manta ray | Mobula alfredi | https://www.inaturalist.org/observations/254012399 | 454899209 | (c) Dean Hester, some rights reserved (CC BY) | cc-by
+75.jpg | Clownfish | Amphiprion ocellaris | https://www.inaturalist.org/observations/186386610 | 325718858 | (c) Petr Knotek, some rights reserved (CC BY) | cc-by
+76.jpg | Lionfish | Pterois volitans | https://www.inaturalist.org/observations/337705864 | 613965135 | (c) Dan Schofield, some rights reserved (CC BY) | cc-by
+77.jpg | Moray eel | Gymnothorax funebris | https://www.inaturalist.org/observations/45276855 | 71786134 | henrya | CC0
+78.jpg | Seahorse | Hippocampus erectus | https://www.inaturalist.org/observations/103705484 | 173630058 | (c) Pauline Walsh Jacobson, some rights reserved (CC BY) | cc-by
+79.jpg | Sunfish | Mola mola | https://www.inaturalist.org/observations/70410479 | 114458708 | (c) Sidonio Paes, some rights reserved (CC BY) | cc-by
+80.jpg | Cuttlefish | Sepia officinalis | https://www.inaturalist.org/observations/253522038 | 453958903 | (c) Falk Viczian Solarboot-Projekte gGmbH, some rights reserved (CC BY) | cc-by
+81.jpg | Octopus | Octopus vulgaris | https://www.inaturalist.org/observations/184933472 | 322883970 | jujuwild | CC0
+82.jpg | Horseshoe crab | Limulus polyphemus | https://www.inaturalist.org/observations/13557151 | 19932165 | daniel_e | CC0
+83.jpg | Sea cucumber | Apostichopus californicus | https://www.inaturalist.org/observations/81759608 | 134117643 | (c) Marilynne Box, some rights reserved (CC BY) | cc-by
+84.jpg | Komodo dragon | Varanus komodoensis | https://www.inaturalist.org/observations/333369842 | 605210073 | (c) rjtizard, some rights reserved (CC BY) | cc-by
+85.jpg | Iguana | Iguana iguana | https://www.inaturalist.org/observations/13085946 | 19063248 | (c) Richard Stovall, some rights reserved (CC BY) | cc-by
+86.jpg | Chameleon | Chamaeleo chamaeleon | https://www.inaturalist.org/observations/353753169 | 645402869 | (c) Ella Savitsky, some rights reserved (CC BY) | cc-by
+87.jpg | Gecko | Hemidactylus frenatus | https://www.inaturalist.org/observations/39957 | 66431 | (c) Juan Manuel Cardona Granda, some rights reserved (CC BY) | cc-by
+88.jpg | King cobra | Ophiophagus hannah | https://www.inaturalist.org/observations/409096686 | 752123858 | max_tibby | CC0
+89.jpg | Rattlesnake | Crotalus atrox | https://www.inaturalist.org/observations/168718832 | 292434278 | (c) Logan J.L. Bradley, some rights reserved (CC BY) | cc-by
+90.jpg | Alligator | Alligator mississippiensis | https://www.inaturalist.org/observations/70017326 | 113744549 | no rights reserved | cc0
+91.jpg | Snapping turtle | Chelydra serpentina | https://www.inaturalist.org/observations/213483284 | 377285223 | bananaphone | CC0
+92.jpg | Flamingo | Phoenicopterus roseus | https://www.inaturalist.org/observations/394274362 | 722790411 | no rights reserved | cc0
+93.jpg | Pelican | Pelecanus occidentalis | https://www.inaturalist.org/observations/3068202 | 3535254 | glmory | CC0
+94.jpg | Kingfisher | Alcedo atthis | https://www.inaturalist.org/observations/3614281 | 4172736 | wouterkoch | CC0
+95.jpg | Woodpecker | Dryocopus pileatus | https://www.inaturalist.org/observations/279638557 | 502174715 | (c) Joe Brewer, some rights reserved (CC BY) | cc-by
+96.jpg | Bald eagle | Haliaeetus leucocephalus | https://www.inaturalist.org/observations/242913275 | 433087982 | rawcomposition | CC0
+97.jpg | Barn owl | Tyto alba | https://www.inaturalist.org/observations/41933118 | 66539287 | (c) Andrew Bazdyrev, some rights reserved (CC BY) | cc-by
+98.jpg | Roadrunner | Geococcyx californianus | https://www.inaturalist.org/observations/142012571 | 243403713 | (c) MarvalPhotography19, some rights reserved (CC BY) | cc-by
+99.jpg | Emu | Dromaius novaehollandiae | https://www.inaturalist.org/observations/90852308 | 150194834 | (c) David Rankin, some rights reserved (CC BY) | cc-by
+100.jpg | Ostrich | Struthio camelus | https://www.inaturalist.org/observations/35215841 | 55506762 | (c) Andrew Allen, some rights reserved (CC BY) | cc-by
+101.jpg | Peacock | Pavo cristatus | https://www.inaturalist.org/observations/51322771 | 81532360 | no rights reserved | cc0
+102.jpg | Macaw | Ara macao | https://www.inaturalist.org/observations/223409469 | 395848909 | (c) Cricket Raspet, some rights reserved (CC BY) | cc-by
+103.jpg | Osprey | Pandion haliaetus | https://www.inaturalist.org/observations/144114174 | 247280869 | (c) Alina Martin, some rights reserved (CC BY) | cc-by
+104.jpg | Peregrine falcon | Falco peregrinus | https://www.inaturalist.org/observations/344008468 | 626747287 | (c) Sunny Joseph, some rights reserved (CC BY) | cc-by
+105.jpg | Great blue heron | Ardea herodias | https://www.inaturalist.org/observations/81811771 | 134213334 | (c) mostbittern, some rights reserved (CC BY) | cc-by
+106.jpg | Praying mantis | Mantis religiosa | https://www.inaturalist.org/observations/248318729 | 443658457 | (c) Ram Dayal Vaishnav, some rights reserved (CC BY) | cc-by
+107.jpg | Ladybird | Coccinella septempunctata | https://www.inaturalist.org/observations/212700015 | 375875537 | (c) Victor Heng, some rights reserved (CC BY) | cc-by
+108.jpg | Bullfrog | Lithobates catesbeianus | https://www.inaturalist.org/observations/97376714 | 161936314 | (c) Nell Cant, some rights reserved (CC BY) | cc-by
+109.jpg | Green sea turtle | Chelonia mydas | https://www.inaturalist.org/observations/203511811 | 359580154 | (c) Jared Shorma, some rights reserved (CC BY) | cc-by
+110.jpg | Ocelot | Leopardus pardalis | https://www.inaturalist.org/observations/343122720 | 624962198 | (c) Emily Turteltaub Nelson, some rights reserved (CC BY) | cc-by
+111.jpg | Margay | Leopardus wiedii | https://www.inaturalist.org/observations/191790778 | 336545285 | bradyreed | CC0
+112.jpg | Canada lynx | Lynx canadensis | https://www.inaturalist.org/observations/182396729 | 318006860 | thyg | CC0
+113.jpg | Pallas’s cat | Otocolobus manul | https://www.inaturalist.org/observations/364058737 | 664585488 | (c) Barry Stewart, some rights reserved (CC BY) | cc-by
+114.jpg | Jaguarundi | Herpailurus yagouaroundi | https://www.inaturalist.org/observations/177511641 | 308737058 | (c) Adeilson Melo, some rights reserved (CC BY) | cc-by
+115.jpg | Grey fox | Urocyon cinereoargenteus | https://www.inaturalist.org/observations/162379551 | 280763558 | rawcomposition | CC0
+116.jpg | Bat-eared fox | Otocyon megalotis | https://www.inaturalist.org/observations/49228838 | 78143456 | baldcoot | CC0
+117.jpg | Black-backed jackal | Lupulella mesomelas | https://www.inaturalist.org/observations/38869718 | 61810430 | (c) Diogo Luiz, some rights reserved (CC BY) | cc-by
+118.jpg | Dhole | Cuon alpinus | https://www.inaturalist.org/observations/63488547 | 101897208 | jayarakesh | CC0
+119.jpg | Coati | Nasua narica | https://www.inaturalist.org/observations/339103709 | 616800224 | (c) Derek Spencer, some rights reserved (CC BY) | cc-by
+120.jpg | Kinkajou | Potos flavus | https://www.inaturalist.org/observations/257234151 | 460922883 | stekkelpak | CC0
+121.jpg | Ringtail | Bassariscus astutus | https://www.inaturalist.org/observations/154516134 | 266994575 | hasfitz5 | CC0
+122.jpg | Fisher | Pekania pennanti | https://www.inaturalist.org/observations/7446126 | 9682793 | parkscanada_capebreton | CC0
+123.jpg | Wolverine | Gulo gulo | https://www.inaturalist.org/observations/28600519 | 44595490 | (c) Syd Cannings, some rights reserved (CC BY) | cc-by
+124.jpg | Stoat | Mustela erminea | https://www.inaturalist.org/observations/70455542 | 114544222 | (c) E. A., some rights reserved (CC BY) | cc-by
+125.jpg | American mink | Neogale vison | https://www.inaturalist.org/observations/338967883 | 616523883 | edwinwilke | CC0
+126.jpg | Pine marten | Martes martes | https://www.inaturalist.org/observations/357943758 | 652907464 | (c) Bartosz Sarnowski, some rights reserved (CC BY) | cc-by
+127.jpg | Banded mongoose | Mungos mungo | https://www.inaturalist.org/observations/367876377 | 671853828 | jack_christmas | CC0
+128.jpg | Aardvark | Orycteropus afer | https://www.inaturalist.org/observations/104628643 | 175359469 | kellyabram | CC0
+129.jpg | Rock hyrax | Procavia capensis | https://www.inaturalist.org/observations/351229611 | 640908893 | myrmecophil | CC0
+130.jpg | Quokka | Setonix brachyurus | https://www.inaturalist.org/observations/191643677 | 336250773 | no rights reserved | cc0
+131.jpg | Numbat | Myrmecobius fasciatus | https://www.inaturalist.org/observations/356482440 | 650096628 | (c) Cal Wood, some rights reserved (CC BY) | cc-by
+132.jpg | Greater bilby | Macrotis lagotis | https://www.inaturalist.org/observations/422085928 | 778395567 | bioshots_jm | CC0
+133.jpg | Sugar glider | Petaurus breviceps | https://www.inaturalist.org/observations/372129653 | 679974138 | (c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY) | cc-by
+134.jpg | Virginia opossum | Didelphis virginiana | https://www.inaturalist.org/observations/103444776 | 173131417 | peakaytea | CC0
+135.jpg | Pika | Ochotona princeps | https://www.inaturalist.org/observations/136840232 | 233599173 | bradenjudson | CC0
+136.jpg | Nutria | Myocastor coypus | https://www.inaturalist.org/observations/22237575 | 34434873 | diegocarau | CC0
+137.jpg | Muskrat | Ondatra zibethicus | https://www.inaturalist.org/observations/47133823 | 74750305 | robertmcleod204 | CC0
+138.jpg | Agouti | Dasyprocta punctata | https://www.inaturalist.org/observations/232162825 | 412425793 | (c) cello caruso-turiello, some rights reserved (CC BY) | cc-by
+139.jpg | Patagonian mara | Dolichotis patagonum | https://www.inaturalist.org/observations/149507669 | 257636433 | (c) Tony King, some rights reserved (CC BY) | cc-by
+140.jpg | Springhare | Pedetes capensis | https://www.inaturalist.org/observations/49720780 | 78936485 | baldcoot | CC0
+141.jpg | Blackbuck | Antilope cervicapra | https://www.inaturalist.org/observations/398009641 | 730070143 | vijaybarve | CC0
+142.jpg | Springbok | Antidorcas marsupialis | https://www.inaturalist.org/observations/137680655 | 235185637 | n_armstrong | CC0
+143.jpg | Greater kudu | Tragelaphus strepsiceros | https://www.inaturalist.org/observations/294608442 | 530281685 | (c) Darío De la Fuente, some rights reserved (CC BY) | cc-by
+144.jpg | Nyala | Tragelaphus angasii | https://www.inaturalist.org/observations/183758023 | 320641826 | martyndrabik | CC0
+145.jpg | Gemsbok | Oryx gazella | https://www.inaturalist.org/observations/146873838 | 252617919 | (c) nmoorhatch, some rights reserved (CC BY) | cc-by
+146.jpg | Sable antelope | Hippotragus niger | https://www.inaturalist.org/observations/190513918 | 333997065 | baldcoot | CC0
+147.jpg | Waterbuck | Kobus ellipsiprymnus | https://www.inaturalist.org/observations/137680622 | 235185005 | n_armstrong | CC0
+148.jpg | Hartebeest | Alcelaphus buselaphus | https://www.inaturalist.org/observations/68224081 | 110413421 | jeanpaulboerekamps | CC0
+149.jpg | Klipspringer | Oreotragus oreotragus | https://www.inaturalist.org/observations/27611678 | 42979992 | megachile | CC0
+150.jpg | Pronghorn | Antilocapra americana | https://www.inaturalist.org/observations/155389936 | 268596217 | dblanco | CC0
+151.jpg | Musk ox | Ovibos moschatus | https://www.inaturalist.org/observations/135090513 | 230366462 | stevestevens | CC0
+152.jpg | Alpine ibex | Capra ibex | https://www.inaturalist.org/observations/148599410 | 255930312 | (c) Philipp Pavelka, some rights reserved (CC BY) | cc-by
+153.jpg | Chamois | Rupicapra rupicapra | https://www.inaturalist.org/observations/384554895 | 703951342 | michiel71 | CC0
+154.jpg | Gaur | Bos gaurus | https://www.inaturalist.org/observations/261336775 | 469486161 | (c) Ramit Singal, some rights reserved (CC BY) | cc-by
+155.jpg | Banteng | Bos javanicus | https://www.inaturalist.org/observations/265125908 | 476169407 | don54 | CC0
+156.jpg | Collared peccary | Pecari tajacu | https://www.inaturalist.org/observations/269160266 | 483912416 | symbioptic | CC0
+157.jpg | Guanaco | Lama guanicoe | https://www.inaturalist.org/observations/206795808 | 365713640 | (c) Christoph Moning, some rights reserved (CC BY) | cc-by
+158.jpg | Grévy’s zebra | Equus grevyi | https://www.inaturalist.org/observations/226374165 | 401471433 | (c) ecovore, some rights reserved (CC BY) | cc-by
+159.jpg | Mandrill | Mandrillus sphinx | https://www.inaturalist.org/observations/193238045 | 339428057 | (c) Julien Renoult, some rights reserved (CC BY) | cc-by
+160.jpg | Gelada | Theropithecus gelada | https://www.inaturalist.org/observations/340107118 | 618853363 | (c) avocat, some rights reserved (CC BY) | cc-by
+161.jpg | Japanese macaque | Macaca fuscata | https://www.inaturalist.org/observations/142592127 | 244490143 | (c) Michael Berardozzi, some rights reserved (CC BY) | cc-by
+162.jpg | Golden lion tamarin | Leontopithecus rosalia | https://www.inaturalist.org/observations/180970994 | 315327452 | mitidi | CC0
+163.jpg | Common marmoset | Callithrix jacchus | https://www.inaturalist.org/observations/299804901 | 540146548 | pedrotterres | CC0
+164.jpg | White-handed gibbon | Hylobates lar | https://www.inaturalist.org/observations/328206089 | 594685247 | (c) Norma Malinowski, some rights reserved (CC BY) | cc-by
+165.jpg | Indri | Indri indri | https://www.inaturalist.org/observations/6987383 | 8944918 | vijaybarve | CC0
+166.jpg | Sifaka | Propithecus verreauxi | https://www.inaturalist.org/observations/108271804 | 182262474 | (c) Jay Pruett, some rights reserved (CC BY) | cc-by
+167.jpg | Dugong | Dugong dugon | https://www.inaturalist.org/observations/11071486 | 15625387 | (c) Wynand Uys, some rights reserved (CC BY) | cc-by
+168.jpg | Grey seal | Halichoerus grypus | https://www.inaturalist.org/observations/52313525 | 83153847 | (c) Kevin Lynch, some rights reserved (CC BY) | cc-by
+169.jpg | Harbour seal | Phoca vitulina | https://www.inaturalist.org/observations/189347405 | 331671523 | (c) nbasargin, some rights reserved (CC BY) | cc-by
+170.jpg | Leopard seal | Hydrurga leptonyx | https://www.inaturalist.org/observations/13290876 | 19460647 | (c) Mike Bowie, some rights reserved (CC BY) | cc-by
+171.jpg | Nurse shark | Ginglymostoma cirratum | https://www.inaturalist.org/observations/214866152 | 379827271 | (c) R Vasconcellos, some rights reserved (CC BY) | cc-by
+172.jpg | Blue tang | Paracanthurus hepatus | https://www.inaturalist.org/observations/252027005 | 451069340 | (c) Jim Moore (Maryland), some rights reserved (CC BY) | cc-by
+173.jpg | Mandarinfish | Synchiropus splendidus | https://www.inaturalist.org/observations/189503916 | 331992166 | (c) Pauline Walsh Jacobson, some rights reserved (CC BY) | cc-by
+174.jpg | Leafy seadragon | Phycodurus eques | https://www.inaturalist.org/observations/342352333 | 623404403 | no rights reserved | cc0
+175.jpg | Blue glaucus | Glaucus atlanticus | https://www.inaturalist.org/observations/104453938 | 175027232 | (c) Thomas Mesaglio, some rights reserved (CC BY) | cc-by
+176.jpg | Mantis shrimp | Odontodactylus scyllarus | https://www.inaturalist.org/observations/38783313 | 61693472 | (c) Kai Squires, some rights reserved (CC BY) | cc-by
+177.jpg | Coconut crab | Birgus latro | https://www.inaturalist.org/observations/31974240 | 50101305 | (c) John Barkla, some rights reserved (CC BY) | cc-by
+178.jpg | Marine iguana | Amblyrhynchus cristatus | https://www.inaturalist.org/observations/411243016 | 756495378 | (c) Dan Vickers, some rights reserved (CC BY) | cc-by
+179.jpg | Gila monster | Heloderma suspectum | https://www.inaturalist.org/observations/371066648 | 677945929 | (c) colorful-corvid, some rights reserved (CC BY) | cc-by
+180.jpg | Thorny devil | Moloch horridus | https://www.inaturalist.org/observations/67092398 | 108311312 | (c) Connor Margetts, some rights reserved (CC BY) | cc-by
+181.jpg | Tuatara | Sphenodon punctatus | https://www.inaturalist.org/observations/267955789 | 481595508 | (c) Flavien Saboureau, some rights reserved (CC BY) | cc-by
+182.jpg | Gharial | Gavialis gangeticus | https://www.inaturalist.org/observations/370759772 | 677338923 | (c) Barry Stewart, some rights reserved (CC BY) | cc-by
+183.jpg | Secretarybird | Sagittarius serpentarius | https://www.inaturalist.org/observations/68263290 | 110488340 | jeanpaulboerekamps | CC0
+184.jpg | Hoopoe | Upupa epops | https://www.inaturalist.org/observations/102071671 | 170557559 | stephenmatthews | CC0
+185.jpg | Kookaburra | Dacelo novaeguineae | https://www.inaturalist.org/observations/1747670 | 2120648 | (c) Tom, some rights reserved (CC BY) | cc-by
+186.jpg | Kea | Nestor notabilis | https://www.inaturalist.org/observations/103356401 | 172959642 | carey_knox_southern_scales | CC0
+187.jpg | Resplendent quetzal | Pharomachrus mocinno | https://www.inaturalist.org/observations/156023432 | 269755032 | (c) er-birds, some rights reserved (CC BY) | cc-by
+188.jpg | Magnificent frigatebird | Fregata magnificens | https://www.inaturalist.org/observations/258500351 | 463807692 | stevestevens | CC0
+189.jpg | Luna moth | Actias luna | https://www.inaturalist.org/observations/22577683 | 34980868 | (c) Michelle W. （鍾偉瑋）, some rights reserved (CC BY) | cc-by
+190.jpg | Gannet | Morus bassanus | https://www.inaturalist.org/observations/237827741 | 423316546 | (c) Brooke J., some rights reserved (CC BY) | cc-by
+191.jpg | Kestrel | Falco sparverius | https://www.inaturalist.org/observations/47861021 | 75920516 | (c) Jonathan Eisen, some rights reserved (CC BY) | cc-by
+192.jpg | Red-eyed tree frog | Agalychnis callidryas | https://www.inaturalist.org/observations/167258822 | 289704683 | (c) Luke Padon, some rights reserved (CC BY) | cc-by
+193.jpg | Fossa | Cryptoprocta ferox | https://www.inaturalist.org/observations/254303313 | 455474738 | (c) Rob Foster, some rights reserved (CC BY) | cc-by
+194.jpg | Giant salamander | Andrias japonicus | https://www.inaturalist.org/observations/372983358 | 681601067 | (c) Raymond Fedrick, some rights reserved (CC BY) | cc-by
+195.jpg | Tamandua | Tamandua mexicana | https://www.inaturalist.org/observations/52705788 | 83800281 | no rights reserved | cc0
+196.jpg | Bushbuck | Tragelaphus scriptus | https://www.inaturalist.org/observations/196137334 | 345230787 | (c) Lucy Keith-Diagne, some rights reserved (CC BY) | cc-by
+197.jpg | Puff adder | Bitis arietans | https://www.inaturalist.org/observations/402929440 | 739744017 | (c) Cricket Raspet, some rights reserved (CC BY) | cc-by
+198.jpg | Harpy eagle | Harpia harpyja | https://www.inaturalist.org/observations/250038602 | 447088675 | (c) Christoph Moning, some rights reserved (CC BY) | cc-by
+199.jpg | European roller | Coracias garrulus | https://www.inaturalist.org/observations/86316481 | 142177927 | (c) Mourad Harzallah, some rights reserved (CC BY) | cc-by
